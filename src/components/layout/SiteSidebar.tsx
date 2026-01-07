@@ -81,10 +81,10 @@ export function SiteSidebar() {
         <div className="flex items-center gap-3 p-2">
           <Avatar>
             <AvatarImage src="https://picsum.photos/seed/user/40/40" />
-            <AvatarFallback>U</AvatarFallback>
+            <AvatarFallback>V</AvatarFallback>
           </Avatar>
           <div className="flex flex-col">
-            <span className="text-sm font-semibold">User</span>
+            <span className="text-sm font-semibold">Vaishnavi Shahane</span>
             <span className="text-xs text-muted-foreground">user@moodboost.com</span>
           </div>
         </div>
