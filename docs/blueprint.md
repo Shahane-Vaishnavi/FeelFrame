@@ -1,4 +1,4 @@
-# **App Name**: MoodBoost
+# **App Name**: FeelFrame
 
 ## Core Features:
 

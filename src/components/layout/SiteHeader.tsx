@@ -13,7 +13,7 @@ export function SiteHeader() {
         {isMobile && <SidebarTrigger />}
         <Link href="/" className="flex items-center gap-2 font-bold font-headline text-lg">
             <Zap className="h-6 w-6 text-primary" />
-            <span className="">MoodBoost</span>
+            <span className="">FeelFrame</span>
         </Link>
     </header>
   );

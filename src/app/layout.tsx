@@ -5,7 +5,7 @@ import AppProviders from './providers';
 import { AppShell } from '@/components/layout/AppShell';
 
 export const metadata: Metadata = {
-  title: 'MoodBoost',
+  title: 'FeelFrame',
   description: 'Track your mood and boost your productivity.',
 };
 

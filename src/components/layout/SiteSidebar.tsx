@@ -57,7 +57,7 @@ export function SiteSidebar() {
       <SidebarHeader className="border-b">
         <div className="flex items-center gap-2">
             <Zap className="w-6 h-6 text-primary"/>
-            <div className="font-headline text-lg font-semibold">MoodBoost</div>
+            <div className="font-headline text-lg font-semibold">FeelFrame</div>
         </div>
       </SidebarHeader>
       <SidebarContent className="p-2">
@@ -85,7 +85,7 @@ export function SiteSidebar() {
           </Avatar>
           <div className="flex flex-col">
             <span className="text-sm font-semibold">Vaishnavi Shahane</span>
-            <span className="text-xs text-muted-foreground">user@moodboost.com</span>
+            <span className="text-xs text-muted-foreground">user@feelframe.com</span>
           </div>
         </div>
         <Button variant="ghost" className="w-full justify-start gap-2" asChild>
